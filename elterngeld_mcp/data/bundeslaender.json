@@ -1,0 +1,141 @@
+{
+  "_doc": "Elterngeldstelle per Bundesland — extracted from elterngeld-blitz/src/lib/bundeslaender.ts. Each entry: organisation, zustaendigkeit, Anschrift, optional online portal URL, expected Bearbeitungsdauer. Common Anlagen list is shared across all entries to avoid duplication.",
+  "common_anlagen": [
+    "Geburtsurkunde des Kindes (Original mit Verwendungszweck 'Elterngeld')",
+    "Verdienstbescheinigungen der letzten 12 Monate vor dem Geburtsmonat",
+    "Mutterschaftsgeld-Bescheinigung der Krankenkasse (falls bezogen)",
+    "AG-Bescheinigung über den Arbeitgeberzuschuss zum Mutterschaftsgeld",
+    "Bei Selbständigkeit: Einkommensteuerbescheid des Vorjahres + EÜR",
+    "Kopie Personalausweis / Aufenthaltstitel"
+  ],
+  "bundeslaender": {
+    "BW": {
+      "name": "Baden-Württemberg",
+      "organisation": "L-Bank (Staatsbank für Baden-Württemberg)",
+      "zustaendigkeit": "Zentrale Bearbeitung für ganz Baden-Württemberg",
+      "anschrift": ["L-Bank", "Bereich Familienförderung", "Schlossplatz 10", "76131 Karlsruhe"],
+      "online_portal": {"name": "L-Bank Online-Antrag", "url": "https://www.l-bank.de/elterngeld"},
+      "bearbeitungsdauer": "ca. 4–8 Wochen"
+    },
+    "BY": {
+      "name": "Bayern",
+      "organisation": "Zentrum Bayern Familie und Soziales (ZBFS)",
+      "zustaendigkeit": "Eine von 7 Regionalstellen — abhängig vom Wohnort",
+      "anschrift": ["ZBFS Hauptverwaltung", "Hegelstr. 2", "95447 Bayreuth"],
+      "online_portal": {"name": "ZBFS Antrag online", "url": "https://www.zbfs.bayern.de/familie/elterngeld/"},
+      "bearbeitungsdauer": "ca. 4–6 Wochen"
+    },
+    "BE": {
+      "name": "Berlin",
+      "organisation": "Bezirksamt des Wohnortes — Elterngeldstelle",
+      "zustaendigkeit": "Eines von 12 Berliner Bezirksämtern",
+      "anschrift": ["zuständiges Bezirksamt", "Elterngeldstelle"],
+      "online_portal": {"name": "ElterngeldDigital", "url": "https://www.elterngeld-digital.de"},
+      "bearbeitungsdauer": "ca. 6–10 Wochen"
+    },
+    "BB": {
+      "name": "Brandenburg",
+      "organisation": "Landesamt für Soziales und Versorgung (LASV)",
+      "zustaendigkeit": "Zentrale Bearbeitung — Außenstellen in Cottbus, Frankfurt(O), Neuruppin, Potsdam",
+      "anschrift": ["LASV Brandenburg", "Lipezker Str. 45", "03048 Cottbus"],
+      "online_portal": {"name": "ElterngeldDigital", "url": "https://www.elterngeld-digital.de"},
+      "bearbeitungsdauer": "ca. 6–8 Wochen"
+    },
+    "HB": {
+      "name": "Bremen",
+      "organisation": "Amt für Soziale Dienste — Junge Menschen und Familie",
+      "zustaendigkeit": "Zentrale Bearbeitung für Bremen + Bremerhaven (eigene Stelle)",
+      "anschrift": ["Amt für Soziale Dienste", "Bahnhofsplatz 29", "28195 Bremen"],
+      "online_portal": {"name": "ElterngeldDigital", "url": "https://www.elterngeld-digital.de"},
+      "bearbeitungsdauer": "ca. 5–8 Wochen"
+    },
+    "HH": {
+      "name": "Hamburg",
+      "organisation": "Elterngeldstelle Hamburg — Behörde für Arbeit, Gesundheit, Soziales, Familie und Integration",
+      "zustaendigkeit": "Zentrale Bearbeitung für ganz Hamburg",
+      "anschrift": ["Behörde für Arbeit u. Soziales", "Hammerbrookstr. 5", "20097 Hamburg"],
+      "online_portal": {"name": "ElterngeldDigital Hamburg", "url": "https://www.hamburg.de/elterngeld"},
+      "bearbeitungsdauer": "ca. 4–6 Wochen"
+    },
+    "HE": {
+      "name": "Hessen",
+      "organisation": "Hessisches Amt für Versorgung und Soziales (HAVS)",
+      "zustaendigkeit": "Eine von 9 HAVS-Stellen — abhängig vom Wohnort",
+      "anschrift": ["HAVS Wiesbaden", "Frankfurter Str. 92", "65189 Wiesbaden"],
+      "online_portal": {"name": "ElterngeldDigital", "url": "https://www.elterngeld-digital.de"},
+      "bearbeitungsdauer": "ca. 6–10 Wochen"
+    },
+    "MV": {
+      "name": "Mecklenburg-Vorpommern",
+      "organisation": "Landesamt für Gesundheit und Soziales (LAGuS)",
+      "zustaendigkeit": "Zentrale Bearbeitung für MV",
+      "anschrift": ["LAGuS MV", "Friedrich-Engels-Platz 5/6", "18055 Rostock"],
+      "online_portal": {"name": "ElterngeldDigital", "url": "https://www.elterngeld-digital.de"},
+      "bearbeitungsdauer": "ca. 6–8 Wochen"
+    },
+    "NI": {
+      "name": "Niedersachsen",
+      "organisation": "Landkreis oder kreisfreie Stadt — Elterngeldstelle",
+      "zustaendigkeit": "Eine von ca. 53 kommunalen Stellen",
+      "anschrift": ["zuständiger Landkreis / kreisfreie Stadt", "Elterngeldstelle"],
+      "online_portal": {"name": "ElterngeldDigital", "url": "https://www.elterngeld-digital.de"},
+      "bearbeitungsdauer": "ca. 6–10 Wochen"
+    },
+    "NW": {
+      "name": "Nordrhein-Westfalen",
+      "organisation": "Kreisverwaltung / Stadtverwaltung — Elterngeldstelle",
+      "zustaendigkeit": "Eine von ca. 53 kommunalen Stellen",
+      "anschrift": ["zuständige Kreis- oder Stadtverwaltung", "Elterngeldstelle"],
+      "online_portal": {"name": "ElterngeldDigital", "url": "https://www.elterngeld-digital.de"},
+      "bearbeitungsdauer": "ca. 8–12 Wochen"
+    },
+    "RP": {
+      "name": "Rheinland-Pfalz",
+      "organisation": "Landesamt für Soziales, Jugend und Versorgung (LSJV)",
+      "zustaendigkeit": "Eine von 5 LSJV-Regionalstellen",
+      "anschrift": ["LSJV RP", "Baedekerstr. 2-20", "56073 Koblenz"],
+      "online_portal": {"name": "ElterngeldDigital", "url": "https://www.elterngeld-digital.de"},
+      "bearbeitungsdauer": "ca. 6–10 Wochen"
+    },
+    "SL": {
+      "name": "Saarland",
+      "organisation": "Ministerium für Bildung und Kultur — Elterngeldstelle",
+      "zustaendigkeit": "Zentrale Bearbeitung für das Saarland",
+      "anschrift": ["MBK Saarland", "Trierer Str. 33", "66111 Saarbrücken"],
+      "online_portal": {"name": "ElterngeldDigital", "url": "https://www.elterngeld-digital.de"},
+      "bearbeitungsdauer": "ca. 4–8 Wochen"
+    },
+    "SN": {
+      "name": "Sachsen",
+      "organisation": "Kommunalverwaltung — Elterngeldstelle",
+      "zustaendigkeit": "Kreisfreie Städte und Landkreise",
+      "anschrift": ["zuständige Kommune", "Elterngeldstelle"],
+      "online_portal": {"name": "ElterngeldDigital", "url": "https://www.elterngeld-digital.de"},
+      "bearbeitungsdauer": "ca. 6–10 Wochen"
+    },
+    "ST": {
+      "name": "Sachsen-Anhalt",
+      "organisation": "Landesverwaltungsamt Sachsen-Anhalt",
+      "zustaendigkeit": "Zentrale Bearbeitung",
+      "anschrift": ["LVwA Sachsen-Anhalt", "Ernst-Kamieth-Str. 2", "06112 Halle (Saale)"],
+      "online_portal": {"name": "ElterngeldDigital", "url": "https://www.elterngeld-digital.de"},
+      "bearbeitungsdauer": "ca. 6–10 Wochen"
+    },
+    "SH": {
+      "name": "Schleswig-Holstein",
+      "organisation": "Landesamt für Soziale Dienste (LASD)",
+      "zustaendigkeit": "Zentrale Bearbeitung",
+      "anschrift": ["LASD Schleswig-Holstein", "Steinmetzstr. 1-11", "24534 Neumünster"],
+      "online_portal": {"name": "ElterngeldDigital", "url": "https://www.elterngeld-digital.de"},
+      "bearbeitungsdauer": "ca. 5–8 Wochen"
+    },
+    "TH": {
+      "name": "Thüringen",
+      "organisation": "Landesverwaltungsamt Thüringen",
+      "zustaendigkeit": "Zentrale Bearbeitung",
+      "anschrift": ["LVwA Thüringen", "Weimarplatz 4", "99423 Weimar"],
+      "online_portal": {"name": "ElterngeldDigital", "url": "https://www.elterngeld-digital.de"},
+      "bearbeitungsdauer": "ca. 5–8 Wochen"
+    }
+  }
+}
